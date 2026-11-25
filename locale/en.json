@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OCG quota window",
+    "description": "Floating window with the remaining quota (rolling / weekly / monthly) of the selected provider (Opencode Go by default); the monthly row also shows average burn rate, projected consumption at reset at the current rate (may exceed 100%) and projected depletion date. Switch providers in the window and click Refresh."
+  }
+}

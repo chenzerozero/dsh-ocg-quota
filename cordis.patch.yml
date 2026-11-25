@@ -1,0 +1,6 @@
+# Registers this package as one plugin row named "ocg-quota".
+# The Host half lives in lib/host.js (the package's "." export); the Web half
+# is picked up from the "./client" export on platform "web".
+- insert:
+    - id: ocg-quota
+      name: 'dsh-ocg-quota'

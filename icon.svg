@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="ocgq-gauge" x1="9" y1="26" x2="27" y2="9" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DB9FB" />
+      <stop offset="1" stop-color="#3650DE" />
+    </linearGradient>
+  </defs>
+  <path d="M10.2 25.8 A 11 11 0 1 1 25.8 25.8" fill="none" stroke="#8E9CB4" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round" />
+  <path d="M10.2 25.8 A 11 11 0 1 1 25.8 25.8" fill="none" stroke="url(#ocgq-gauge)" stroke-width="4" stroke-linecap="round" stroke-dasharray="33.7 51.9" />
+  <circle cx="18" cy="18" r="2.6" fill="#FFFFFF" fill-opacity="0.9" />
+</svg>
